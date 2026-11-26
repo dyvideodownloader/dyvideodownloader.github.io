@@ -22,7 +22,7 @@ jobs:
         run: |
           unzip -q website-source.zip -d website
           cp app-ads.txt website/
-          python3 website/build.py --base https://doyoon2002.github.io
+          python3 website/build.py --base https://dyvideodownloader.github.io
       - uses: actions/upload-pages-artifact@v3
         with:
           path: website/dist
