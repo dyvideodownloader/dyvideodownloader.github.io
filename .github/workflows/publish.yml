@@ -1,3 +1,4 @@
+
 name: Publish DYVD website
 on:
   push:
@@ -23,6 +24,7 @@ jobs:
           unzip -q website-source.zip -d website
           cp app-ads.txt website/
           python3 website/build.py --base https://dyvideodownloader.github.io
+          cp dyvd-pro-privacy.html website/dist/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: website/dist
